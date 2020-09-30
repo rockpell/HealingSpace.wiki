@@ -1,0 +1,1 @@
+We limited range of auto moving.

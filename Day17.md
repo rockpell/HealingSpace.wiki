@@ -1,12 +1,12 @@
-Today, we decided to rearrange our code for character moving.
+Today, we decided to rearrange our codes for character moving.
 
-At first it was so desperate but we finally did it.
+At first, it was so desperate but we finally did it.
 
-we move code for moving from character class to controller manager class.
+we move code for motion from character class to controller manager class.
 
-in this process, we added a variable named "nowCharacter" because we need to separate characters from each other.
+In this process, we added a variable named "nowCharacter" because we need to separate characters from each other.
 
-it has successfully done, and now we are going to make rest of things about spaces tomorrow.
+It has successfully done, and now we are going to make the rest of things about spaces tomorrow.
 
 for example, 
 

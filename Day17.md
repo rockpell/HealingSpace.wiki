@@ -15,3 +15,5 @@ for example,
 2. functions getting stones when touched randomly appeared monsters.
 
 3. functions touching everything like mouse clicking.
+
+4. UI toggle when touch the character.
